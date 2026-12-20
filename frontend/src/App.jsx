@@ -2,12 +2,12 @@ import { useState, useEffect, useCallback } from "react";
 import "./App.css";
 
 const API_URL = "http://127.0.0.1:8000";
-const SALESMAN_NAME = "Pensor Flash";
+const SALESMAN_NAME = "Flash";
 
 const STORAGE_USER_KEY = "pensor_5_1_user";
 const STORAGE_PAGE_KEY = "pensor_5_1_page";
 
-const emptyForm = {
+const emptyForm = { 
   name: "",
   category: "",
   purchasePrice: "",
